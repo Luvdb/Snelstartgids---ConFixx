@@ -2,8 +2,6 @@ import { useState } from 'react';
 import { WikiHeader } from './components/WikiHeader';
 import { WikiSidebar } from './components/WikiSidebar';
 import { WikiContent } from './components/WikiContent';
-import { FeedbackButton } from './components/FeedbackButton';
-
 export default function App() {
   const [activeSection, setActiveSection] = useState('welcome');
 
@@ -14,7 +12,6 @@ export default function App() {
         <WikiSidebar activeSection={activeSection} onSectionChange={setActiveSection} />
         <WikiContent activeSection={activeSection} />
       </div>
-      <FeedbackButton />
     </div>
   );
 }

@@ -11,7 +11,7 @@ export function WikiHeader() {
           </div>
           <div>
             <h1 className="text-2xl">ConFixx® Software</h1>
-            <p className="text-sm text-muted-foreground">Snelstartgids</p>
+            <p className="text-sm text-muted-foreground">Quick Start Guide</p>
           </div>
         </div>
         <img src={Logo} alt="Van der Blij" className="h-16" />

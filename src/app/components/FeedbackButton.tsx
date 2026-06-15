@@ -40,19 +40,19 @@ export function FeedbackButton() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                 </svg>
               </div>
-              <p>Bedankt voor uw feedback!</p>
+              <p>Thank you for your feedback!</p>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="p-4">
               <label htmlFor="feedback" className="text-sm text-muted-foreground block mb-2">
-                Meld een bug of mis je functionaliteiten? Laat het ons weten!
+                Found a bug or missing functionality? Let us know!
               </label>
               <textarea
                 id="feedback"
                 value={feedback}
                 onChange={(e) => setFeedback(e.target.value)}
                 className="w-full min-h-32 p-3 bg-input-background border border-border rounded-md resize-none focus:outline-none focus:ring-2 focus:ring-ring"
-                placeholder="Typ hier uw feedback..."
+                placeholder="Type your feedback here..."
                 required
               />
               <button
@@ -60,7 +60,7 @@ export function FeedbackButton() {
                 className="w-full mt-3 bg-primary text-primary-foreground px-4 py-2 rounded hover:opacity-90 transition-opacity flex items-center justify-center gap-2 font-medium"
               >
                 <Send className="w-4 h-4" />
-                Verstuur
+                Submit
               </button>
             </form>
           )}
